@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Docker Compose Demo</title>
+</head>
+
+<body>
+
+    <h1>Frontend Container</h1>
+
+    <button onclick="callBackend()">
+        Call Backend
+    </button>
+
+    <p id="result"></p>
+
+    <script>
+
+        function callBackend() {
+
+            fetch("http://localhost:8080/hello")
+                .then(res => res.text())
+                .then(data => {
+                    document.getElementById("result").innerText = data
+                })
+
+        }
+
+    </script>
+
+</body>
+
+</html>

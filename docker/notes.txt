@@ -1,0 +1,2 @@
+git remote add origin <remote_repository_URL>
+git push -u origin main
